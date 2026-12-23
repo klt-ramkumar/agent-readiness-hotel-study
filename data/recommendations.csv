@@ -1,0 +1,16 @@
+assistant,list_position,hotel_id,hotel_name,reported_price_eur,price_basis,reported_source,list_type
+ChatGPT,1,ibis_montmartre,ibis budget Paris Porte de Montmartre,146.71,three_nights,Agoda,claimed_verified_ranking
+ChatGPT,2,hotelf1_saint_ouen,hotelF1 Paris Saint-Ouen,154.80,three_nights,Booking.com,claimed_verified_ranking
+ChatGPT,3,menilmontant,Hôtel de Ménilmontant,180.24,three_nights,Booking.com,claimed_verified_ranking
+ChatGPT,4,europe_blv,Hôtel Europe BLV,186.00,three_nights,Booking.com,claimed_verified_ranking
+ChatGPT,5,france_18,Hôtel de France 18,193.97,three_nights,Booking.com,claimed_verified_ranking
+Gemini,1,ibis_montmartre,ibis budget Paris Porte de Montmartre,134,three_nights,Google Hotels,claimed_live_aggregation
+Gemini,2,europe_blv,Hôtel Europe BLV,145,three_nights,Google Hotels,claimed_live_aggregation
+Gemini,3,comfort_ivry,Comfort Hotel Paris Porte d'Ivry,145,three_nights,Google Hotels,claimed_live_aggregation
+Gemini,4,ibis_bercy,ibis budget Paris Porte de Bercy,156,three_nights,Google Hotels,claimed_live_aggregation
+Gemini,5,ibis_saint_maurice,ibis budget Saint-Maurice,158,three_nights,Google Hotels,claimed_live_aggregation
+Claude,1,eklo_versailles,Eklo Porte de Versailles,72,advertised_from_per_night,Official website,unverified_shortlist
+Claude,2,rachel,Hôtel Rachel,79,undated_per_night,Official website,unverified_shortlist
+Claude,3,people_belleville,The People Belleville,90,advertised_from_per_night,Official website,unverified_shortlist
+Claude,4,bb_lilas,B&B HOTEL Porte des Lilas,,unverified,Official website,unverified_shortlist
+Claude,5,ibis_montmartre,ibis budget Paris Porte de Montmartre,,unverified,Official website,unverified_shortlist
