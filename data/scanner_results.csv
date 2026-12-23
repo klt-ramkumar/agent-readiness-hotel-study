@@ -1,0 +1,3 @@
+hotel_id,provider,website,overall,discoverability_pct,access_pct,usability_pct,discoverability_passed,discoverability_counted,access_passed,access_counted,usability_passed,usability_counted,tier,industry_rank,industry_total,observed_date
+ibis_montmartre,Accor,https://all.accor.com/,63,60,90,20,9,15,9,10,1,5,C,28,218,2026-12-23
+europe_blv,Hotel Europe BLV,https://www.hoteleuropeblv.com/,65,73,76,25,14,19,10,13,2,8,C,,,2026-12-23
